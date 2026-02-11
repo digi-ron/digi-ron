@@ -23,6 +23,7 @@ Generally I try to tie my own 'curiosity' projects in with the same technology I
 | 🟠⚪ | Ruby/Jekyll | Github Pages |
 | 🟠⚪ | Batchfile | |
 | 🟠🔵 | Python | |
+| 🟠🔵 | PHP | only one real-world project under my belt, with a couple of PoCs on the side |
 | 🔴🔵 | Bash script | Very Rarely |
 
 ## Products and Ecosystems
