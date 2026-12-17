@@ -31,11 +31,11 @@ As is inevitable for developers, I've become the official S.M.E (Subject Matter 
 
 | ⚫ | Product/Ecosystem | Notes |
 | ----- | ----- | ----- |
-| 🟢⚪ | Microsoft 365 | SharePoint Online and Power Platform focused with the occasional Azure solution |
-| 🟡⚪ | Optimizely CMS | |
+| 🟢⚪ | Optimizely CMS | |
+| 🟡⚪ | Microsoft 365 | SharePoint Online and Power Platform focused with the occasional Azure solution |
+| 🟡🔵 | TrueNAS | Most recently Scale but ran a Core server for 4 years prior |
 | 🟡⚪ | Umbraco | |
 | 🟡🔵 | Docker | Primarily custom apps for TrueNAS Scale and images to be run under a Windows host |
-| 🟡🔵 | TrueNAS | Most recently Scale but ran a Core server for 4 years prior |
 | 🟠⚪🔵 | FAMP/LAMP | Scattered through the last decade but easy enough to come back to |
 | 🔴⚪ | Salesforce | Usually limited to calling it as an external data source |
 
